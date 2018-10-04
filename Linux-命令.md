@@ -6,3 +6,7 @@ fdisk -l
 ```
 df -h
 ```
+#### 查看java jdk 安装路径
+```
+/usr/libexec/java_home -V
+```
